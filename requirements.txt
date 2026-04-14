@@ -154,7 +154,7 @@ future==1.0.0
 gast==0.7.0
 gcsfs==2025.3.0
 GDAL==3.8.4
-gdown==5.2.1
+gdown==5.2.2
 geemap==0.35.3
 geocoder==1.38.1
 geographiclib==2.1
