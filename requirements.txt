@@ -522,7 +522,7 @@ pytest==8.4.2
 python-apt==0.0.0
 python-box==7.3.2
 python-dateutil==2.9.0.post0
-python-dotenv==1.2.1
+python-dotenv==1.2.2
 python-fasthtml==0.12.40
 python-json-logger==4.0.0
 python-louvain==0.16
