@@ -350,7 +350,7 @@ mdurl==0.1.2
 mgwr==2.2.1
 miniKanren==1.0.5
 missingno==0.5.2
-mistune==3.2.0
+mistune==3.2.1
 mizani==0.13.5
 mkl==2025.3.1
 ml_dtypes==0.5.4
