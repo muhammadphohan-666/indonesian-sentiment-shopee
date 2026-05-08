@@ -526,7 +526,7 @@ python-dotenv==1.2.1
 python-fasthtml==0.12.40
 python-json-logger==4.0.0
 python-louvain==0.16
-python-multipart==0.0.22
+python-multipart==0.0.27
 python-slugify==8.0.4
 python-snappy==0.7.3
 python-utils==3.9.1
