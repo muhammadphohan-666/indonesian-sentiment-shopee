@@ -103,7 +103,7 @@ debugpy==1.8.15
 decorator==4.4.2
 defusedxml==0.7.1
 deprecation==2.1.0
-diffusers==0.36.0
+diffusers==0.38.0
 dill==0.3.8
 distributed==2025.9.1
 distributed-ucxx-cu12==0.46.0
