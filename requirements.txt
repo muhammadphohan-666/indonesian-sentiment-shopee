@@ -153,7 +153,7 @@ fsspec==2024.2.0
 future==1.0.0
 gast==0.7.0
 gcsfs==2025.3.0
-GDAL==3.8.4
+GDAL==3.13.0
 gdown==5.2.1
 geemap==0.35.3
 geocoder==1.38.1
